@@ -87,17 +87,22 @@ Essa etapa permite analisar a importância das características e entender melho
 
 ## Resultados
 
-model_type  use_lags       MAE      RMSE        R2
-0      random_forest      True  2.975025  3.802901  0.414053
-1            xgboost      True  3.062020  3.921951  0.376793
-2              ridge      True  2.975157  3.827021  0.406597
-3  linear_regression      True  2.976626  3.831016  0.405357
-4              lasso      True  3.032351  3.867380  0.394015
-5      random_forest     False  3.585151  4.538848  0.165171
-6            xgboost     False  3.647073  4.622771  0.134014
-7              ridge     False  3.607587  4.587334  0.147240
-8  linear_regression     False  3.613762  4.595013  0.144383
-9              lasso     False  3.610075  4.594054  0.144740
+A tabela abaixo apresenta a comparação entre os modelos de Machine Learning,
+considerando duas configurações: com utilização de variáveis defasadas (Lags)
+e sem a utilização dessas variáveis.
+
+| Modelo | Lags | MAE | RMSE | R² |
+|---|:---:|---:|---:|---:|
+| Random Forest | Sim | 2.9750 | 3.8029 | 0.4141 |
+| XGBoost | Sim | 3.0620 | 3.9220 | 0.3768 |
+| Ridge | Sim | 2.9752 | 3.8270 | 0.4066 |
+| Regressão Linear | Sim | 2.9766 | 3.8310 | 0.4054 |
+| Lasso | Sim | 3.0324 | 3.8674 | 0.3940 |
+| Random Forest | Não | 3.5852 | 4.5388 | 0.1652 |
+| XGBoost | Não | 3.6471 | 4.6228 | 0.1340 |
+| Ridge | Não | 3.6076 | 4.5873 | 0.1472 |
+| Regressão Linear | Não | 3.6138 | 4.5950 | 0.1444 |
+| Lasso | Não | 3.6101 | 4.5941 | 0.1447 |
 
 ## Objetivo de aprendizado
 
